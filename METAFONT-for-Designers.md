@@ -26,8 +26,8 @@ The XQuartz project is an open-source implementation of the X Window System that
 Get started with METAFONT
 Open the terminal, type „mf“ and press Enter. The terminal should return 
 
-This is METAFONT, Version 2.718281 (TeX Live 2012)
-**
+`This is METAFONT, Version 2.718281 (TeX Live 2012)`
+`**`
 
 That’s the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the „gray.tfm“ file anymore that you will need for METAFONTs proofing mode. To generate this file, type „mktexfm gray“ and press Enter. Done.
 
