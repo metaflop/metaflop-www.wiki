@@ -16,6 +16,7 @@ There are three ways you can get them on your Mac:
 * get it over the Apple developer website
 * open the Terminal (_HD > Programs > Utilities > Terminal_), type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
 ￼
+
 When installed, the developer tools will be placed in the Macintosh HD > Library > Developer directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the "Developer" folder from the Macintosh HD > Library directory.
 (2)
 
