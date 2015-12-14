@@ -1,15 +1,11 @@
 LaTeX, TeX and [METAFONT](https://en.wikipedia.org/wiki/Metafont) are not preinstalled on Mac OS X. This is a guide for designers how to make it work on Mac OS X:
 
 ## Install MacTex
-The governing LaTeX distribution for Mac OS X is MacTeX. This distribution is actually an all-in-one package as it not only contains the LaTeX distribution, but also several editors (including TeXShop we need later on) and other useful stuff. So let’s cut to the case: head over to the MacTeX website from the TeX Users Group. If you follow the link you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
+The governing LaTeX distribution for Mac OS X is MacTeX. This distribution is actually an all-in-one package as it not only contains the LaTeX distribution, but also several editors (including TeXShop we need later on) and other useful stuff. So let’s cut to the case: head over to [MacTeX](http://www.tug.org/mactex/index.html) from the [TeX Users Group](http://www.tug.org). If you follow the [link](http://www.tug.org/mactex/mactex-download.html) you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
 
 Once you’ve downloaded the distribution, install it by double-clicking the .dmg file. The rest is just the same installation procedure as any other Mac software.
 
-Now, open your Applications folder and search for a folder called TeX. This contains everything you need, as can be seen here:
-
-￼
-
-TeXShop and TeXworks are both open source LaTeX editors, released under the GPL. You can start right away working with them.
+Now, open your Applications folder and search for a folder called TeX. This contains everything you need. TeXShop and TeXworks are both open source LaTeX editors, released under the GPL. You can start right away working with them.
 1)
 
 ## Install the command line developer tool (cc)
