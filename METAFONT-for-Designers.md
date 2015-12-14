@@ -7,7 +7,7 @@ Once you’ve downloaded the distribution, install it by double-clicking the .dm
 
 Now, open your _Applications_ folder and search for a folder called _TeX_. It contains everything you need. [TeXShop](https://en.wikipedia.org/wiki/TeXShop) and [TeXworks](https://www.tug.org/texworks/) are both open source LaTeX editors, released under the [GPL](http://www.gnu.org/licenses/gpl-3.0.en.html). You can start right away working with them.
 
-See also: [Installing LaTeX on Mac OS X](http://www.howtotex.com/howto/installing-latex-on-mac-os-x/), 
+See also: [Installing LaTeX on Mac OS X](http://www.howtotex.com/howto/installing-latex-on-mac-os-x/)
 
 ## Install the command line developer tool (cc)
 Part of OS X is its powerful command-line interface, where we can make use of a number of tools for configuring and customizing the system, and run programs as METAFONT and scripts.
