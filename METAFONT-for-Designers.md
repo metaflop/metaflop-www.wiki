@@ -12,11 +12,10 @@ Now, open your _Applications_ folder and search for a folder called _TeX_. It co
 Part of OS X is its powerful command-line interface, where we can make use of a number of tools for configuring and customizing the system, and run programs as METAFONT and scripts.
 While OS X ships with a number of common commands, by default Apple does not include those that are used for checking out, compiling, and otherwise managing code for developing applications.
 There are three ways you can get them on your Mac: 
-– install Apple's XCode developer suite, which is available via the Mac App Store for free
-– get it over the Apple developer website
-–  open the Terminal (HD > Programs > Utilities > Terminal), type "make" or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
+* install Apple's XCode developer suite, which is available via the Mac App Store for free
+* get it over the Apple developer website
+* open the Terminal (_HD > Programs > Utilities > Terminal_), type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
 ￼
-
 When installed, the developer tools will be placed in the Macintosh HD > Library > Developer directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the "Developer" folder from the Macintosh HD > Library directory.
 (2)
 
