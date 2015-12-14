@@ -1,8 +1,6 @@
-This guide explains how to install METAFONT on Mac OS X.
+LaTeX, TeX and [METAFONT](https://en.wikipedia.org/wiki/Metafont) are not preinstalled on Mac OS X. This is a guide for designers how to make it work on Mac OS X:
 
-LaTeX, TeX and METAFONT are not preinstalled on Mac OS X. Here is the way to make it work on Mac OS X:
-
-Install MacTex
+## Install MacTex
 The governing LaTeX distribution for Mac OS X is MacTeX. This distribution is actually an all-in-one package as it not only contains the LaTeX distribution, but also several editors (including TeXShop we need later on) and other useful stuff. So let’s cut to the case: head over to the MacTeX website from the TeX Users Group. If you follow the link you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
 
 Once you’ve downloaded the distribution, install it by double-clicking the .dmg file. The rest is just the same installation procedure as any other Mac software.
@@ -14,7 +12,7 @@ Now, open your Applications folder and search for a folder called TeX. This cont
 TeXShop and TeXworks are both open source LaTeX editors, released under the GPL. You can start right away working with them.
 1)
 
-Install the command line developer tool (cc)
+## Install the command line developer tool (cc)
 Part of OS X is its powerful command-line interface, where we can make use of a number of tools for configuring and customizing the system, and run programs as METAFONT and scripts.
 While OS X ships with a number of common commands, by default Apple does not include those that are used for checking out, compiling, and otherwise managing code for developing applications.
 There are three ways you can get them on your Mac: 
@@ -26,7 +24,7 @@ There are three ways you can get them on your Mac:
 When installed, the developer tools will be placed in the Macintosh HD > Library > Developer directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the "Developer" folder from the Macintosh HD > Library directory.
 2)
 
-Install XQuartz/X11
+## Install XQuartz/X11
 The XQuartz project is an open-source implementation of the X Window System that runs on OS X. You can download the package under xquartz.macosforge.org. Install and restart your computer to make X11 default server.
 
 Get started with METAFONT
@@ -38,7 +36,7 @@ This is METAFONT, Version 2.718281 (TeX Live 2012)
 That’s the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the „gray.tfm“ file anymore that you will need for METAFONTs proofing mode. To generate this file, type „mktexfm gray“ and press Enter. Done.
 
 
-How to edit a METAFONT in TeXShop
+## How to edit a METAFONT in TeXShop
 2. download „make.engine“ from xxx
 3. copy the file to the TeXShop folder „cp /Users/MM/Projekte/Metaflop/MF_Fonts/github/local/metaflop-font-calport_mm/make.engine ~/Library/TeXShop/Engines“
 4. change file permission „chmod ugo+rwx "make.engine““
