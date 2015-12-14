@@ -10,6 +10,6 @@ The developer guide contains information for Metaflop developers. If you want to
 
 All about METAFONT for Mac OS X. If you'd like to code your own METAFONTs or contribute to one of our MFs, then this guide will help to get you started.
 
-# License
+# [License](https://github.com/metaflop/metaflop-www/wiki/License)
 
 Here you find all the licenses for our METAFONTs, the code and the project.
