@@ -12,4 +12,4 @@ All about METAFONT for Mac OS X. If you'd like to code your own METAFONTs or con
 
 # [License](https://github.com/metaflop/metaflop-www/wiki/License)
 
-Here you find all the licenses for our METAFONTs, the code and the project.
+Here you find all the licenses for the project code and our METAFONTs.
