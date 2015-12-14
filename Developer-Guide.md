@@ -47,8 +47,3 @@ Create a file *.env* with the content
     PARTY_FOUL_OAUTH_TOKEN=<github repo oauth token>
 
 in */path/to/shared* on your server.
-
-## License
-
-The sourcecode of this project is licensed under the [GPL v3](http://www.gnu.org/copyleft/gpl.html).
-All generated fonts of this project are dual licensed under the [GPL v3](http://www.gnu.org/copyleft/gpl.html) and the [OFL](http://scripts.sil.org/OFL).
