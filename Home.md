@@ -1,0 +1,15 @@
+# About
+
+Find general informations about the open source web application Metaflop, its origins, and what the heck it is.
+
+# Developer Guide
+
+The developer guide contains information for Metaflop developers. If you want to contribute to the project, this guide explains how to get the source and work with it.
+
+# METAFONT for Designers
+
+All about METAFONT for Mac OS X. If you'd like to code your own METAFONTs or contribute to one of our MFs, then this guide will help to get you started.
+
+# License
+
+Here you find all the licenses for our METAFONTs, the code and the project.
