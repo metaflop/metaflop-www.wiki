@@ -6,7 +6,7 @@ The governing LaTeX distribution for Mac OS X is MacTeX. This distribution is ac
 Once you’ve downloaded the distribution, install it by double-clicking the .dmg file. The rest is just the same installation procedure as any other Mac software.
 
 Now, open your _Applications_ folder and search for a folder called _TeX_. It contains everything you need. [TeXShop](https://en.wikipedia.org/wiki/TeXShop) and [TeXworks](https://www.tug.org/texworks/) are both open source LaTeX editors, released under the [GPL](http://www.gnu.org/licenses/gpl-3.0.en.html). You can start right away working with them.
-1)
+(1)
 
 ## Install the command line developer tool (cc)
 Part of OS X is its powerful command-line interface, where we can make use of a number of tools for configuring and customizing the system, and run programs as METAFONT and scripts.
@@ -18,7 +18,7 @@ There are three ways you can get them on your Mac:
 ￼
 
 When installed, the developer tools will be placed in the Macintosh HD > Library > Developer directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the "Developer" folder from the Macintosh HD > Library directory.
-2)
+(2)
 
 ## Install XQuartz/X11
 The XQuartz project is an open-source implementation of the X Window System that runs on OS X. You can download the package under xquartz.macosforge.org. Install and restart your computer to make X11 default server.
@@ -42,5 +42,5 @@ That’s the confirmation that METAFONT runs on your system. The only thing is t
 8. Typeset 
 
 - - -
-1) Installing LaTeX on Mac OS X, http://www.howtotex.com/howto/installing-latex-on-mac-os-x/
-2) Install command line developer tools in OS X, Topher Kessler, http://www.cnet.com/how-to/install-command-line-developer-tools-in-os-x/
+(1) Installing LaTeX on Mac OS X, http://www.howtotex.com/howto/installing-latex-on-mac-os-x/
+(2) Install command line developer tools in OS X, Topher Kessler, http://www.cnet.com/how-to/install-command-line-developer-tools-in-os-x/
