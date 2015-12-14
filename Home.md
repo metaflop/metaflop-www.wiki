@@ -2,7 +2,7 @@
 
 Find general informations about the open source web application Metaflop, its origins, and what the heck it is.
 
-# Developer Guide
+# [Developer Guide](https://github.com/metaflop/metaflop-www/wiki/Developer-Guide)
 
 The developer guide contains information for Metaflop developers. If you want to contribute to the project, this guide explains how to get the source and work with it.
 
