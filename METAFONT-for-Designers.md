@@ -24,18 +24,18 @@ When installed, the developer tools will be placed in the Macintosh HD > Library
 The XQuartz project is an open-source implementation of the X Window System that runs on OS X. You can download the package under xquartz.macosforge.org. Install and restart your computer to make X11 default server.
 
 Get started with METAFONT
-Open the terminal, type „mf“ and press Enter. The terminal should return 
+Open the terminal, type `mf` and press Enter. The terminal should return 
 
 `This is METAFONT, Version 2.718281 (TeX Live 2012)`
 `**`
 
-That’s the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the „gray.tfm“ file anymore that you will need for METAFONTs proofing mode. To generate this file, type „mktexfm gray“ and press Enter. Done.
+That’s the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the „gray.tfm“ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
 
 
 ## How to edit a METAFONT in TeXShop
 2. download „make.engine“ from xxx
-3. copy the file to the TeXShop folder „cp /Users/MM/Projekte/Metaflop/MF_Fonts/github/local/metaflop-font-calport_mm/make.engine ~/Library/TeXShop/Engines“
-4. change file permission „chmod ugo+rwx "make.engine““
+3. copy the file to the TeXShop folder `cp /local path/make.engine ~/Library/TeXShop/Engines`
+4. change file permission `chmod ugo+rwx "make.engine"`
 5. Open TeXShop
 6. open font.mf in TeXShop
 7. choose „make“ from the pulldown menu beside the Typeset button on any document window.
