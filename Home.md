@@ -1,4 +1,4 @@
-# About
+# [About](https://github.com/metaflop/metaflop-www/wiki/About)
 
 Find general informations about the open source web application Metaflop, its origins, and what the heck it is.
 
