@@ -32,7 +32,7 @@ Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press 
 That is the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the _gray.tfm_ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
 
 
-## How to edit a METAFONT in TeXShop
+## How to proof a METAFONT in TeXShop
 1. go to our github site
 2. download and save „MF_Proof.engine“
 3. copy the file to your local TeXShop folder `cp /local path/make.engine ~/Library/TeXShop/Engines`
