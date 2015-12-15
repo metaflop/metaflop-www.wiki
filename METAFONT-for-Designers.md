@@ -14,7 +14,7 @@ While OS X ships with a number of common commands, by default Apple does not inc
 There are three ways you can get them on your Mac: 
 * install Apple's XCode developer suite, which is available via the [Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?ls=1&mt=12) for free
 * get it over the [Apple developer website](https://developer.apple.com/xcode/)
-* open the Terminal _(_HD > Programs > Utilities > Terminal_)_, type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
+* open the Terminal _(HD > Programs > Utilities > Terminal)_, type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
 ￼
 
 When installed, the developer tools will be placed in the _Macintosh HD > Library > Developer_ directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the _Developer_ folder from the _Macintosh HD > Library_ directory.
@@ -24,12 +24,12 @@ When installed, the developer tools will be placed in the _Macintosh HD > Librar
 The XQuartz project is an open-source implementation of the X Window System that runs on OS X. [Download](xquartz.macosforge.org) the package, install and restart your computer to make X11 your default server.
 
 ## Get started with METAFONT
-Open the terminal, type `mf` and press Enter. The terminal should return 
+Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press Enter. The terminal should return 
 
 `This is METAFONT, Version 2.718281 (TeX Live 2012)`
 `**`
 
-That’s the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the „gray.tfm“ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
+That is the confirmation that METAFONT runs on your system. The only thing is that current versions of MacTeX don’t include the _gray.tfm_ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
 
 
 ## How to edit a METAFONT in TeXShop
