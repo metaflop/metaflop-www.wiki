@@ -1,6 +1,6 @@
 [LaTeX](https://www.latex-project.org), [TeX](https://en.wikipedia.org/wiki/TeX) and [METAFONT](https://en.wikipedia.org/wiki/Metafont) are not preinstalled on Mac OS X. This is a guide for designers how to install and work with METAFONT on Mac OS X:
 
-## Install MacTex
+## Install MacTeX
 The main LaTeX distribution for Mac OS X is MacTeX. This package contains the LaTeX distribution, several editors (including TeXShop we need later on) and other useful stuff. Head over to [MacTeX](http://www.tug.org/mactex/index.html) from the [TeX Users Group](http://www.tug.org). If you follow the [link](http://www.tug.org/mactex/mactex-download.html) you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
 
 Once you’ve downloaded the distribution, install it by double-clicking the `.dmg` file. The rest is just the same installation procedure as any other Mac software.
