@@ -35,7 +35,7 @@ That is the confirmation that METAFONT runs on your system. While creating fonts
 ## METAFONT proofing for TeXShop
 1. go to our github site
 2. download and save „MF_Proof.engine“
-3. copy the file to your local TeXShop folder `cp /local path/make.engine ~/Library/TeXShop/Engines`
+3. copy the file to your local TeXShop folder `cp /local path/MF_proof.engine ~/Library/TeXShop/Engines`
 4. change the file permission `chmod ugo+rwx "MF_Proof.engine"`
 5. open TeXShop
 6. open a _font.mf_ file or another METAFONT in TeXShop
