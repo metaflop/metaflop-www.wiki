@@ -1,9 +1,9 @@
-LaTeX, TeX and [METAFONT](https://en.wikipedia.org/wiki/Metafont) are not preinstalled on Mac OS X. This is a guide for designers how to install and work with METAFONT on Mac OS X:
+[LaTeX](https://www.latex-project.org), [TeX](https://en.wikipedia.org/wiki/TeX) and [METAFONT](https://en.wikipedia.org/wiki/Metafont) are not preinstalled on Mac OS X. This is a guide for designers how to install and work with METAFONT on Mac OS X:
 
 ## Install MacTex
-The governing LaTeX distribution for Mac OS X is MacTeX. This distribution is actually an all-in-one package as it not only contains the LaTeX distribution, but also several editors (including TeXShop we need later on) and other useful stuff. So let’s cut to the case: head over to [MacTeX](http://www.tug.org/mactex/index.html) from the [TeX Users Group](http://www.tug.org). If you follow the [link](http://www.tug.org/mactex/mactex-download.html) you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
+The main LaTeX distribution for Mac OS X is MacTeX. This package contains the LaTeX distribution, several editors (including TeXShop we need later on) and other useful stuff. Head over to [MacTeX](http://www.tug.org/mactex/index.html) from the [TeX Users Group](http://www.tug.org). If you follow the [link](http://www.tug.org/mactex/mactex-download.html) you can immediately download it. Note that the package is about 2 GB and thus may take a while to be downloaded (depending on your internet connection).
 
-Once you’ve downloaded the distribution, install it by double-clicking the .dmg file. The rest is just the same installation procedure as any other Mac software.
+Once you’ve downloaded the distribution, install it by double-clicking the `.dmg` file. The rest is just the same installation procedure as any other Mac software.
 
 Now, open your _Applications_ folder and search for a folder called _TeX_. It contains everything you need. [TeXShop](https://en.wikipedia.org/wiki/TeXShop) and [TeXworks](https://www.tug.org/texworks/) are both open source LaTeX editors, released under the [GPL](http://www.gnu.org/licenses/gpl-3.0.en.html). You can start right away working with them.
 (1)
@@ -13,8 +13,8 @@ Part of OS X is its powerful command-line interface, where we can make use of a 
 While OS X ships with a number of common commands, by default Apple does not include those that are used for checking out, compiling, and otherwise managing code for developing applications.
 There are three ways you can get them on your Mac: 
 * install Apple's XCode developer suite, which is available via the Mac App Store for free
-* get it over the Apple developer website
-* open the Terminal (_HD > Programs > Utilities > Terminal_), type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
+* get it over the [Apple developer website](https://developer.apple.com/xcode/)
+* open the Terminal _(_HD > Programs > Utilities > Terminal_)_, type `make` or any desired common developer command, and press Enter, and then when prompted you can install the developer tools
 ￼
 
 When installed, the developer tools will be placed in the Macintosh HD > Library > Developer directory, which you can peruse to see what exactly has been installed. To uninstall these tools, simply remove the "Developer" folder from the Macintosh HD > Library directory.
