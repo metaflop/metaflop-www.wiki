@@ -26,7 +26,7 @@ The XQuartz project is an open-source implementation of the X Window System that
 ## Get started with METAFONT
 Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press Enter. The terminal should return: 
 
-`This is METAFONT, Version 2.718281 (TeX Live 2012)`
+`This is METAFONT, Version 2.718281 (TeX Live 2012)` 
 `**`
 
 That is the confirmation that METAFONT runs on your system. 
