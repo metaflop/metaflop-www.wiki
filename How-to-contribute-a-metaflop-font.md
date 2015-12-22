@@ -1,4 +1,4 @@
-Our METAFONTs have a specific structure so they are compatible with Metaflop:
+Our METAFONTs have a specific structure so they are compatible with Metaflop. To contribute your METAFONT the following requirements needs to be fulfilled:
 
 1. Create the required files structure, have a look at e.g. https://github.com/metaflop/metaflop-font-bespoke and https://github.com/metaflop/metaflop-font-fetamont.
    * Create a file *font.mf* in the top level directory. This is the starting point which will be invoked.
