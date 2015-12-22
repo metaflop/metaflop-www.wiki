@@ -1,5 +1,3 @@
-## How to contribute a Metaflop font
-
 Our METAFONTs have a specific structure so they are compatible with Metaflop:
 
 1. Create the required files structure, have a look at e.g. https://github.com/metaflop/metaflop-font-bespoke and https://github.com/metaflop/metaflop-font-fetamont.
