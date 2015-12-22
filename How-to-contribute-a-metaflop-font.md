@@ -1,8 +1,6 @@
-## How to contribute a metaflop font
+## How to contribute a Metaflop font
 
-**This is a rough draft, work in progress**
-
-The structure is planned to change, but for now this is how a metaflop font should look like to be compatible with metaflop.
+Our METAFONTs have a specific structure so they are compatible with Metaflop:
 
 1. Create the required files structure, have a look at e.g. https://github.com/metaflop/metaflop-font-bespoke and https://github.com/metaflop/metaflop-font-fetamont.
    * Create a file *font.mf* in the top level directory. This is the starting point which will be invoked.
