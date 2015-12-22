@@ -10,7 +10,7 @@ The developer guide contains information for Metaflop developers. If you want to
 
 All about METAFONT for Mac OS X. If you'd like to code your own METAFONTs or contribute to one of our MFs, then this guide will help to get you started.
 
-# [How to contribute a Metaflop font](https://github.com/metaflop/metaflop-www/wiki/How-to-contribute-a-metaflop-font)
+# [Contribute your METAFONT to Metaflop ](https://github.com/metaflop/metaflop-www/wiki/How-to-contribute-a-metaflop-font)
 
 All about how to contribute a METAFONT to Metaflop, the framework of the font, parameter settings and so forth.
 
