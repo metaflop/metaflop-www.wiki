@@ -38,11 +38,12 @@ While creating fonts, it is useful to enlarge the character shapes enough to be 
 1. go to our github site
 2. download and save „MF_Proof.engine“
 3. copy the file to your local TeXShop folder `cp /local path/MF_proof.engine ~/Library/TeXShop/Engines`
-4. change the file permission `chmod ugo+rwx "MF_Proof.engine"`
-5. open TeXShop
-6. open a _font.mf_ file or another METAFONT in TeXShop
-7. choose „MF_Proof“ from the pulldown menu beside the Typeset button on any document window
-8. press Typeset 
+4. go to the local TeXShop engines folder `cd ~/Library/TeXShop/Engines`
+5. change the file permission `chmod ugo+rwx "MF_Proof.engine"`
+6. open TeXShop
+7. open a _font.mf_ file or another METAFONT in TeXShop
+8. choose „MF_Proof“ from the pulldown menu beside the Typeset button on any document window
+9. press Typeset 
 
 - - -
 (1) Installing LaTeX on Mac OS X, http://www.howtotex.com/howto/installing-latex-on-mac-os-x/
