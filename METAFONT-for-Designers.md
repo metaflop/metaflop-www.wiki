@@ -35,7 +35,7 @@ While creating fonts, it is useful to enlarge the character shapes enough to be 
 
 
 ## METAFONT proofing for TeXShop
-1. go to our github site, download and save „MF_Proof.engine“
+1. go to our github site, download and save [MF_Proof.engine](https://github.com/metaflop/metaflop-www/blob/master/MF_Proof.engine)
 2. open the Terminal (HD > Programs > Utilities > Terminal)
 3. copy the file to your local TeXShop folder `cp /local path/MF_proof.engine ~/Library/TeXShop/Engines`
 4. go to the local TeXShop engines folder `cd ~/Library/TeXShop/Engines`
