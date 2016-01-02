@@ -29,7 +29,7 @@ Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press 
 `This is METAFONT, Version 2.718281 (TeX Live 2012)` 
 `**`
 
-That is the confirmation that METAFONT runs on your system. METAFONT displays now a `**` prompt, which is METAFONT’s way of asking you for an input file name. METAFONT source files are suffixed _.mf_ and if you don't have MF files ready you can force quit the routine by pressing `control-D`.
+That is the confirmation that METAFONT runs on your system. METAFONT displays a `**` prompt, which is METAFONT’s way of asking you for an input file name. METAFONT source files are suffixed _.mf_ and if you don't have MF files ready you can force quit the routine by pressing `control-D`.
 
 While creating fonts, it is useful to enlarge the character shapes enough to be able to make out small details. This blowing-up process is called proofing. METAFONT works together with _GFtoDVI_, another program created as part of the TeX project, to do this. The only thing is that current versions of MacTeX don’t include the _gray.tfm_ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
 
