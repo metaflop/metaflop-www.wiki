@@ -34,11 +34,12 @@ That is the confirmation that METAFONT runs on your system. METAFONT displays a 
 While creating fonts, it is useful to enlarge the character shapes enough to be able to make out small details. This blowing-up process is called proofing. METAFONT works together with _GFtoDVI_, another program created as part of the TeX project, to do this. The only thing is that current versions of MacTeX don’t include the _gray.tfm_ file anymore that you will need for METAFONTs proofing mode. To generate this file, type `mktexfm gray` and press Enter. Done.
 
 1. download one of our [Metaflop fonts](https://github.com/metaflop/metaflop-www/tree/master/mf) or get a METAFONT from the [CTAN archive](https://www.ctan.org/tex-archive/fonts)
-1. go to your local MF file folder `cd /local path`
-2. enter the source file name and execute it with `mf font`
-3. METAFONT generates a bitmap output called  _font.2602gf_ and a _font.log_ file. The _gf (generic font)_ file is suffixed _.*gf_ respectively, where, in a typical unix installation, the _*_ stands for the font resolution.
-4. `gftodvi font` generates a bitmap needed for large-scale proofs called _font.dvi_
-5. open _font.dvi_ in TeXShop, that will generate and display _font.pdf_
+2. open the Terminal (HD > Programs > Utilities > Terminal)
+3. go to your local MF file folder `cd /local path`
+4. enter the source file name and execute it with `mf font`
+5. METAFONT generates a bitmap output called  _font.2602gf_ and a _font.log_ file. The _gf (generic font)_ file is suffixed _.*gf_ respectively, where, in a typical unix installation, the _*_ stands for the font resolution.
+6. `gftodvi font` generates a bitmap needed for large-scale proofs called _font.dvi_
+7. open _font.dvi_ in TeXShop, that will generate and display _font.pdf_
 
 
 ## METAFONT proofing for TeXShop
