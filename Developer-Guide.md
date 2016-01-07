@@ -1,3 +1,10 @@
+Metaflop is...
+
+... a javascript powered web interface
+... a sinatra based backend
+... a unix tool chain that generates the preview and output fonts
+The output is a downloadable opentype font.
+
 ## Prerequisites
 
 * ruby >= 1.9.2 ([rbenv](http://rbenv.org/) or [rvm](http://beginrescueend.com/) recommended)
