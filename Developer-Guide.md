@@ -1,6 +1,6 @@
 ## General
 
-Megaflop is a javascript powered web interface, a sinatra based backend and a unix tool chain that generates the preview and output fonts. The output is a downloadable [opentype font](https://en.wikipedia.org/wiki/OpenType).
+Metaflop is a javascript powered web interface, a sinatra based backend and a unix tool chain that generates the preview and output fonts. The output is a downloadable [opentype font](https://en.wikipedia.org/wiki/OpenType).
 
 ## Prerequisites
 
