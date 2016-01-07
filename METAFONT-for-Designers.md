@@ -48,7 +48,7 @@ While creating fonts, it is useful to enlarge the character shapes enough to be 
 4. go to the local TeXShop engines folder `cd ~/Library/TeXShop/Engines`
 5. change the file permission `chmod ugo+rwx "MFproof.engine"`
 6. open TeXShop
-7. open a _font.mf_ file or another METAFONT in TeXShop
+7. open a METAFONT source file name, i.e. _font.mf_ in TeXShop
 8. choose „MFproof“ from the pulldown menu beside the Typeset button on any document window
 9. press Typeset 
 
