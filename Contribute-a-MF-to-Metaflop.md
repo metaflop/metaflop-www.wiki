@@ -7,5 +7,5 @@ Our METAFONTs have a specific structure so they are compatible with the Metaflop
    * Define the adjustable range of the parameter as *$ <lower_bound> / <upper_bound>*, e.g. *$ 3 / 6* (https://github.com/metaflop/metaflop-font-fetamont/blob/master/font.mf#L16)
    * Optional: Put all your glyph files in a sub directory "glyphs". You can there further create sub directories as you like.
    * Optional: Create a top level *glyphs.mf* that references all the other glyph files. This way you only need to include the *glyphs.mf* in your *font.mf*.
-2. Create a github repository, which we then can fork and include. This is optional, but is the easiest way. If you are not familiar with git/github get a short introduction [here](https://medium.com/@dfosco/git-for-designers-856c434716e#.n6dar9dso).
+2. Create a github repository, which we then can fork and include. This is optional, but is the easiest way. If you are not familiar with git/github get a short introduction for designers [here](https://medium.com/@dfosco/git-for-designers-856c434716e#.n6dar9dso).
 3. Tell us about it (e.g. in a tweet, through a github issue)
