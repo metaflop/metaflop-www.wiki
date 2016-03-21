@@ -1,1 +1,1 @@
-[mf2outline](https://github.com/linusromer/mf2outline) is a python script that converts METAFONT fonts to outline formats like OpenType. The documentation of the script you can find in the [PDF](https://github.com/linusromer/mf2outline/blob/master/doc/mf2outline-doc.pdf).
+[mf2outline](https://github.com/linusromer/mf2outline) is a python script from Linus Romer that converts METAFONT fonts to outline formats like OpenType. The documentation of the script you can find in the [PDF](https://github.com/linusromer/mf2outline/blob/master/doc/mf2outline-doc.pdf).
