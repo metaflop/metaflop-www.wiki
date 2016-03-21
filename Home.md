@@ -16,7 +16,7 @@ All about how to contribute a METAFONT to Metaflop, the framework of the font, p
 
 # [From METAFONT to Metaflop](https://github.com/metaflop/metaflop-www/wiki/From-METAFONT-to-outline)
 
-How you convert a METAFONT with mf2outline to outline formats like OpenType.
+How to convert a METAFONT to outline formats like OpenType.
 
 # [License](https://github.com/metaflop/metaflop-www/wiki/License)
 
