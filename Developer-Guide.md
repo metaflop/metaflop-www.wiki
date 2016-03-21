@@ -1,6 +1,6 @@
 ## General
 
-Metaflop is a javascript powered web interface, a sinatra based backend and a unix tool chain that generates the preview and output fonts. The outputs are downloadable as [OpenType](https://en.wikipedia.org/wiki/OpenType) font or a webfont package including [EOT](https://en.wikipedia.org/wiki/Embedded_OpenType),[WOFF](https://en.wikipedia.org/wiki/Web_Open_Font_Format), SVG and [TTF](https://en.wikipedia.org/wiki/TrueType).
+Metaflop is a [JavaScript](https://en.wikipedia.org/wiki/JavaScript) powered web interface, a [Sinatra](https://en.wikipedia.org/wiki/Sinatra_(software)) based backend and a unix tool chain that generates the preview and output fonts. The outputs are downloadable as [OpenType](https://en.wikipedia.org/wiki/OpenType) font or a webfont package including [EOT](https://en.wikipedia.org/wiki/Embedded_OpenType),[WOFF](https://en.wikipedia.org/wiki/Web_Open_Font_Format), SVG and [TTF](https://en.wikipedia.org/wiki/TrueType).
 
 ## Prerequisites
 
