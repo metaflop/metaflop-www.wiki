@@ -14,7 +14,7 @@ All about METAFONT for Mac OS X. If you'd like to code your own METAFONTs or con
 
 All about how to contribute a METAFONT to Metaflop, the framework of the font, parameter settings and so forth.
 
-# [From METAFONT to Metaflop](https://github.com/metaflop/metaflop-www/wiki/From-METAFONT-to-outline)
+# [From METAFONT to outline](https://github.com/metaflop/metaflop-www/wiki/From-METAFONT-to-outline)
 
 How to convert a METAFONT to outline formats like OpenType.
 
