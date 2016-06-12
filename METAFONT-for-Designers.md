@@ -27,8 +27,8 @@ The XQuartz project is an open-source implementation of the X Window System that
 Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press Enter. The terminal should return: 
 
 `This is METAFONT, Version 2.7182818 (TeX Live 2016)` 
-`**`
 
+`**`
 
 That is the confirmation that METAFONT runs on your system. METAFONT displays a `**` prompt, which is METAFONT’s way of asking you for an input file name. METAFONT source files are suffixed _.mf_ and if you don't have MF files ready you can force quit the routine by pressing `control-D`.
 
