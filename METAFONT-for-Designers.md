@@ -21,7 +21,7 @@ When installed, the developer tools will be placed in the _Macintosh HD > Librar
 (2)
 
 ## Install XQuartz/X11
-The XQuartz project is an open-source implementation of the X Window System that runs on OS X. [Download](xquartz.macosforge.org) the package, install and restart your computer to make X11 your default server.
+The XQuartz project is an open-source implementation of the X Window System that runs on OS X. [Download](https://www.xquartz.org/) the package, install and restart your computer to make X11 your default server.
 
 ## Get started with METAFONT
 Open the Terminal _(HD > Programs > Utilities > Terminal)_, type `mf` and press Enter. The terminal should return: 
