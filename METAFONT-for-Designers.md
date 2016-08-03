@@ -55,5 +55,5 @@ While creating fonts, it is useful to enlarge the character shapes enough to be 
 9. press Typeset 
 
 - - -
-(1) Installing LaTeX on Mac OS X, http://www.howtotex.com/howto/installing-latex-on-mac-os-x/
+(1) Installing LaTeX on Mac OS X, http://www.howtotex.com/howto/installing-latex-on-mac-os-x/  
 (2) Install command line developer tools in OS X, Topher Kessler, http://www.cnet.com/how-to/install-command-line-developer-tools-in-os-x/
