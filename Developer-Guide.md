@@ -27,11 +27,3 @@ Metaflop is a [JavaScript](https://en.wikipedia.org/wiki/JavaScript) powered web
 3. Copy the file *config/db.yml.sample* to *config/db.yml* and update the mysql username and password
 4. `$ rackup`
 5. Go to [localhost:9292](http://localhost:9292)
-
-## Deployment
-
-Create a file *.env* with the content
-
-    PARTY_FOUL_OAUTH_TOKEN=<github repo oauth token>
-
-in */path/to/shared* on your server.
